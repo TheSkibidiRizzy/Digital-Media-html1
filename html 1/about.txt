@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<th><a href="index.html">HOME</a></th>
+<th><a href="photo.html">PHOTOGRAPHY</a></th>
+<th><a href="design.html">DESIGN</a></th>
+<th><a href="about.html">ABOUT</a></th>
+<body style="background-color:cornflowerblue;">
+<table>
+<tr>
+<h1>Design</h1>
+<p>A collage of my favourite things.</p>
+
+<img src="collage.png" width="1000" height="700">
+</body>
+</html>
